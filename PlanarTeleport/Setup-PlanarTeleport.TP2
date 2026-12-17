@@ -20,6 +20,10 @@ LANGUAGE ~English~
          ~english~
          ~PlanarTeleport/translations/english/text.tra~
 
+LANGUAGE ~Schinese~
+         ~schinese~
+         ~PlanarTeleport/translations/schinese/text.tra~
+
 LANGUAGE ~Francais (d'Oghmatiques)~
          ~french~
          ~PlanarTeleport/translations/french/text.tra~
